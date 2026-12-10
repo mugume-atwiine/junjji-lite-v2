@@ -1,0 +1,5 @@
+runs/
+demos/
+results/
+__pycache__/
+_mj.urdf

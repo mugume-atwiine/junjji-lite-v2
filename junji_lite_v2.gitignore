@@ -1,0 +1,9 @@
+.venv/
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+runs/*
+!runs/trained_mujoco_*/
+!runs/balance_mlp_mujoco_ft/
+runs/trained_mujoco_*/progress.csv
+*.gif

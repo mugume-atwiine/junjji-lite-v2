@@ -1,0 +1,57 @@
+{
+  "generated_by": "designs/cad/junji_lite_v2/make_urdf_lite2.py",
+  "wheel_radius_m": 0.0325,
+  "track_m": 0.151,
+  "total_mass_kg": 0.5232,
+  "body_mass_kg": 0.4544,
+  "wheel_mass_kg": 0.0344,
+  "body_com_m": [
+    0.00077,
+    0.00032,
+    0.08937
+  ],
+  "body_pitch_inertia_kgm2": 0.0010424,
+  "wheel_spin_inertia_kgm2": 2.2412e-05,
+  "axle_height_m": 0.0325,
+  "camera": {
+    "parent": "base_link",
+    "pos_m": [
+      0.0325,
+      -0.0,
+      0.13695
+    ],
+    "pitch_down_rad": 0.20944,
+    "fov_diag_deg": 65.0,
+    "hfov_deg": 54.01,
+    "vfov_deg": 41.84,
+    "height_above_ground_m": 0.1694
+  },
+  "imu": {
+    "parent": "base_link",
+    "pos_m": [
+      -0.017,
+      -0.0035,
+      0.11405
+    ]
+  },
+  "ultrasonic": {
+    "parent": "base_link",
+    "pos_m": [
+      0.033,
+      -0.0,
+      0.16307
+    ],
+    "max_range_m": 4.0,
+    "cone_deg": 15.0
+  },
+  "encoder": {
+    "slots": 20,
+    "edges_per_rev": 40
+  },
+  "motor": {
+    "stall_torque_per_volt": 0.013,
+    "no_load_speed_per_volt": 3.45,
+    "max_volts": 9.6,
+    "dead_band_duty": 0.18
+  }
+}
